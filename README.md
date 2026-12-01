@@ -8,7 +8,7 @@
 
 # Hi, I’m Abhishek.
 
-I build where **machine learning meets useful software**: computer vision, real-time video, evaluation you can trust, LLM agents with human review, and the systems around them. I’m a **Data Science Intern at Amagi**, working on detection and real-time video reframing, and a Computer Science & Data Science student at **BMSCE**, based in Bengaluru.
+I build where **machine learning meets useful software**: computer vision, real-time video, evaluation you can trust, LLM agents with human review, and the systems around them. I’m a **Data Science Intern at Amagi**, working on computer vision and real-time video systems, and a Computer Science & Data Science student at **BMSCE**, based in Bengaluru.
 
 **[Explore my portfolio ↗](https://r-v-abhishek.github.io/Portfolio-Website/)** · [Work](https://r-v-abhishek.github.io/Portfolio-Website/projects/) · [Experience](https://r-v-abhishek.github.io/Portfolio-Website/experience/amagi/) · [About](https://r-v-abhishek.github.io/Portfolio-Website/about/) · [Contact](https://r-v-abhishek.github.io/Portfolio-Website/contact/)
 
