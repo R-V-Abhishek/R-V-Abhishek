@@ -14,13 +14,15 @@ I build where **machine learning meets useful software**: computer vision, real-
 
 ## A few things I’ve built
 
-| Project                                                                                          | What it explores                                                                                                                             |
-| :----------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------- |
-| [SwaraSync](https://r-v-abhishek.github.io/Portfolio-Website/about/#music)                       | Carnatic singing practice: tonic locking, pitch on a 22-shruti grid, and grammar checks for 101 ragas, on the web or fully on-device.        |
-| [ReCycleGuard](https://github.com/R-V-Abhishek/ReCycleGuard)                                     | An audited LangGraph agent for e-waste compliance, with bounded tool use, a deterministic gate, human review, and pre-registered evaluation. |
-| [CA Study Companion](https://github.com/R-V-Abhishek/CA_Study_Guide)                             | An invitation-only, self-hosted study app: exam-question pipeline, LLM topic suggestions, and human curation before anything is published.   |
-| [Network Intrusion Detection](https://github.com/R-V-Abhishek/network-intrusion-detection-nosql) | Two-stage classification on a Kafka → Spark stream, with Cassandra, Redis, and a live dashboard.                                             |
-| [Expense Logger](https://github.com/R-V-Abhishek/Expense-Logger)                                 | Conversational expense tracking with LangGraph routing, thread memory, and a persistent ledger.                                              |
+| Project                                                                                          | What it explores                                                                                                                                                    |
+| :----------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [SwaraSync](https://r-v-abhishek.github.io/Portfolio-Website/about/#music)                       | Carnatic singing practice: tonic locking, pitch on a 22-shruti grid, and grammar checks for 101 ragas, on the web or fully on-device.                               |
+| [ReCycleGuard](https://github.com/R-V-Abhishek/ReCycleGuard)                                     | An audited LangGraph agent for e-waste compliance, with bounded tool use, a deterministic gate, human review, and pre-registered evaluation.                        |
+| [CA Study Companion](https://github.com/R-V-Abhishek/CA_Study_Guide)                             | An invitation-only, self-hosted study app: exam-question pipeline, LLM topic suggestions, and human curation before anything is published.                          |
+| [Peek](https://addons.mozilla.org/firefox/addon/peek-circle-to-search/)                          | Circle to Search for Firefox and Zen: drag a box around anything on a page and search it with Google Lens or Bing. ([Source](https://github.com/R-V-Abhishek/Peek)) |
+| [Ghostty hints](https://github.com/R-V-Abhishek/ghostty)                                         | A Ghostty terminal fork that labels paths, hashes, and URLs on screen; type a label to copy one. Extends work by Graziano Misuraca and Josh Bode.                   |
+| [Network Intrusion Detection](https://github.com/R-V-Abhishek/network-intrusion-detection-nosql) | Two-stage classification on a Kafka → Spark stream, with Cassandra, Redis, and a live dashboard.                                                                    |
+| [Expense Logger](https://github.com/R-V-Abhishek/Expense-Logger)                                 | Conversational expense tracking with LangGraph routing, thread memory, and a persistent ledger.                                                                     |
 
 [More work & explorations →](https://r-v-abhishek.github.io/Portfolio-Website/projects/)
 
